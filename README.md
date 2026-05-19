@@ -109,7 +109,7 @@ Ambiguity is a bug. An untyped parameter, an undocumented side effect, a silentl
 
 ## License
 
-MIT
+MIT — see [LICENSE](./LICENSE) for full text.
 
 ---
 
@@ -223,4 +223,4 @@ cp SKILL.md ~/.hermes/skills/software-development/cogent/SKILL.md
 
 ## 许可证
 
-MIT
+MIT — 完整文本见 [LICENSE](./LICENSE)
