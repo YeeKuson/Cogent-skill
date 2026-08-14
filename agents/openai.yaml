@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cogent — Architecture First"
+  short_description: "Align architecture and constraints before changing code"
+  default_prompt: "Use $architecture-first-coding to align the architecture, decisions, and verification before changing this codebase."
